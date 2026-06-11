@@ -17,14 +17,12 @@ public class ProjectsPage {
         open("/projects");
     }
 
-
     public void createProject(String name, String code) {
         $(byText("Create new project")).click();
         $("#project-name").setValue(name);
         $("#project-code").setValue(code);
         $(byText("Create project")).click();
     }
-
 
     public void deleteProject(String projectName) {
         $(byText(projectName))

@@ -1,5 +1,6 @@
-package tests;
+package tests.ui;
 
+import adapters.BaseAdapter;
 import com.codeborne.selenide.Configuration;
 import com.codeborne.selenide.logevents.SelenideLogger;
 import io.qameta.allure.selenide.AllureSelenide;
@@ -20,6 +21,7 @@ public class BaseTest {
     protected WebDriver driver;
     protected LoginPage loginPage;
     protected ProjectsPage projectsPage;
+    protected BaseAdapter baseAdapter;
     protected String email = System.getProperty("email", PropertyReader.getProperty("email"));
     protected String password = System.getProperty("password", PropertyReader.getProperty("password"));
 
